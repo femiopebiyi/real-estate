@@ -1,0 +1,38 @@
+/* App-level styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Smooth scrolling offset for fixed navbar */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Focus states for accessibility */
+:focus-visible {
+  outline: 2px solid var(--secondary-gold);
+  outline-offset: 2px;
+}
+
+/* Selection styles */
+::selection {
+  background: var(--secondary-gold);
+  color: var(--white);
+}
+
+/* Loading animation for images */
+img {
+  background: linear-gradient(
+    90deg,
+    var(--warm-gray-100) 0%,
+    var(--warm-gray-200) 50%,
+    var(--warm-gray-100) 100%
+  );
+  background-size: 200% 100%;
+}

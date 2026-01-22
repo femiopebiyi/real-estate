@@ -1,0 +1,138 @@
+.neighborhoods-section {
+  background: var(--white);
+}
+
+.neighborhoods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.neighborhood-card {
+  position: relative;
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-medium);
+}
+
+.neighborhood-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.neighborhood-image {
+  position: relative;
+  height: 300px;
+}
+
+.neighborhood-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.neighborhood-card:hover .neighborhood-image img {
+  transform: scale(1.05);
+}
+
+.neighborhood-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 40%,
+    rgba(26, 43, 74, 0.95) 100%
+  );
+}
+
+.neighborhood-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px;
+  color: var(--white);
+}
+
+.neighborhood-content h3 {
+  color: var(--white);
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.neighborhood-content p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.neighborhood-stats {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.neighborhood-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.neighborhood-stat .stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--secondary-gold);
+}
+
+.neighborhood-stat .stat-label {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.neighborhood-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--secondary-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: gap var(--transition-fast);
+}
+
+.neighborhood-card:hover .neighborhood-link {
+  gap: 12px;
+}
+
+@media (max-width: 1024px) {
+  .neighborhoods-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .neighborhoods-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .neighborhood-image {
+    height: 280px;
+  }
+  
+  .neighborhood-content {
+    padding: 25px;
+  }
+}
