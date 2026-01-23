@@ -10,7 +10,7 @@ const listings = [
     beds: 6,
     baths: 8,
     sqft: 9500,
-    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop',
     featured: true,
   },
   {
@@ -21,7 +21,7 @@ const listings = [
     beds: 5,
     baths: 6,
     sqft: 7200,
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&h=600&fit=crop',
     featured: true,
   },
   {
@@ -32,7 +32,7 @@ const listings = [
     beds: 7,
     baths: 9,
     sqft: 12000,
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop',
     featured: true,
   },
   {
@@ -43,7 +43,7 @@ const listings = [
     beds: 4,
     baths: 5,
     sqft: 5800,
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&h=600&fit=crop',
     featured: false,
   },
   {
@@ -54,7 +54,7 @@ const listings = [
     beds: 3,
     baths: 4,
     sqft: 4200,
-    image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop',
     featured: false,
   },
   {
@@ -65,7 +65,7 @@ const listings = [
     beds: 5,
     baths: 6,
     sqft: 8500,
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=800&h=600&fit=crop',
     featured: false,
   },
 ];

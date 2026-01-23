@@ -23,7 +23,7 @@ const Hero = () => {
         <div className="hero-agent">
           <div className="agent-photo">
             <img 
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face" 
+              src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&h=400&fit=crop&crop=face" 
               alt="Alexandra Mitchell - Real Estate Agent"
             />
           </div>

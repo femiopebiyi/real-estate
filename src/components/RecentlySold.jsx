@@ -11,7 +11,7 @@ const soldProperties = [
     beds: 6,
     baths: 8,
     sqft: 9200,
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=600&h=400&fit=crop',
     daysOnMarket: 18,
   },
   {
@@ -23,7 +23,7 @@ const soldProperties = [
     beds: 7,
     baths: 9,
     sqft: 11500,
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&h=400&fit=crop',
     daysOnMarket: 32,
   },
   {
@@ -35,7 +35,7 @@ const soldProperties = [
     beds: 4,
     baths: 5,
     sqft: 4800,
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&h=400&fit=crop',
     daysOnMarket: 14,
   },
   {
@@ -47,7 +47,7 @@ const soldProperties = [
     beds: 5,
     baths: 6,
     sqft: 6800,
-    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop',
     daysOnMarket: 45,
   },
   {
@@ -59,7 +59,7 @@ const soldProperties = [
     beds: 5,
     baths: 6,
     sqft: 5500,
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=600&h=400&fit=crop',
     daysOnMarket: 21,
   },
 ];

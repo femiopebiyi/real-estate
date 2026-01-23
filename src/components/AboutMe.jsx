@@ -22,7 +22,7 @@ const AboutMe = () => {
           <div className="about-image">
             <div className="image-frame">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=800&fit=crop&crop=face" 
+                src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&h=800&fit=crop&crop=face" 
                 alt="Alexandra Mitchell - Beverly Hills Real Estate Agent"
               />
             </div>
